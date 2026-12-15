@@ -1,5 +1,15 @@
 # Changelog
 
+## [0.4.1](https://github.com/os-factory/factory-commits/compare/factory-proof-v0.4.0...factory-proof-v0.4.1) (2026-12-15)
+
+### Features
+
+* **spec:** proof stores other than git notes, and what a signature proves ([#20](https://github.com/os-factory/factory-commits/issues/20)) ([c62f7fe](https://github.com/os-factory/factory-commits/commit/c62f7fe13f7d5abac04fe054387b5d9437f79ab1))
+
+### Bug Fixes
+
+* a statement for another tree or commit no longer fails verify ([#22](https://github.com/os-factory/factory-commits/issues/22)) ([3a951d3](https://github.com/os-factory/factory-commits/commit/3a951d378967d608e189e5e884d00990c4094358)), closes [#21](https://github.com/os-factory/factory-commits/issues/21)
+
 ## [0.4.0](https://github.com/os-factory/factory-commits/compare/factory-proof-v0.3.0...factory-proof-v0.4.0) (2026-12-03)
 
 ### Features
